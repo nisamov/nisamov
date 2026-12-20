@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linuxcore.site/">
-    <img src="/media/rosa/linuxcore.png" alt="linuxcore" width="48%" />
+  <a href="https://hikarune.online/">
+    <img src="/media/rosa/hikarune.png" alt="hikarune" width="48%" />
   </a>
   &nbsp;
   <a href="mailto:nisamov.contact@gmail.com">
