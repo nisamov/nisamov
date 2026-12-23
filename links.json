@@ -1,14 +1,8 @@
 {
-  "azul": {
-    "linkedin.png": "https://www.linkedin.com/in/nisamov/",
-    "contacto.png": "mailto:nisamov.contact@gmail.com",
-    "gists.png": "https://gist.github.com/nisamov",
-    "orcid.png": "https://orcid.org/0009-0008-5144-7706"
-  },
-  "rosa": {
-    "credly.png": "https://www.credly.com/users/nisamov/badges/credly",
-    "linuxcore.png": "https://linuxcore.site/",
-    "sobremi.png": "https://nisamov.is-a.dev/",
-    "hikarune.png": "https://hikarune.online/"
-  }
+  "sobremi": {"titulo": "Sobre mí", "texto": "nisamov.is-a.dev", "url": "https://nisamov.is-a.dev/", "icono": "https://api.iconify.design/mdi/account.svg"},
+  "linkedin": {"titulo": "LinkedIn", "texto": "in/nisamov", "url": "https://www.linkedin.com/in/nisamov/", "icono": "https://api.iconify.design/mdi/linkedin.svg"},
+  "contacto": {"titulo": "Contacto", "texto": "Escríbeme un correo", "url": "mailto:nisamov.contact@gmail.com", "icono": "https://api.iconify.design/mdi/email.svg"},
+  "gists": {"titulo": "Gists", "texto": "Configs de laboratorio", "url": "https://gist.github.com/nisamov", "icono": "https://api.iconify.design/mdi/code-braces.svg"},
+  "credly": {"titulo": "Credly", "texto": "Mis insignias", "url": "https://www.credly.com/users/nisamov/badges/credly", "icono": "https://api.iconify.design/mdi/certificate.svg"},
+  "orcid": {"titulo": "ORCID", "texto": "Perfil de investigador", "url": "https://orcid.org/0009-0008-5144-7706", "icono": "https://api.iconify.design/simple-icons/orcid.svg"}
 }
