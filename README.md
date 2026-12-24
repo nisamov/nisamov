@@ -25,10 +25,10 @@ Más repositorios: [victrix](https://github.com/Nisamov/victrix), un servicio pa
 ## Dónde encontrarme
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nisamov/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/linkedin-oscuro.svg"><img src="media/enlaces/linkedin-claro.svg" alt="LinkedIn" width="264"></picture></a>
-  <a href="https://orcid.org/0009-0008-5144-7706"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/orcid-oscuro.svg"><img src="media/enlaces/orcid-claro.svg" alt="ORCID" width="264"></picture></a>
   <a href="mailto:nisamov.contact@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/contacto-oscuro.svg"><img src="media/enlaces/contacto-claro.svg" alt="Contacto" width="264"></picture></a>
-  <a href="https://gist.github.com/nisamov"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/gists-oscuro.svg"><img src="media/enlaces/gists-claro.svg" alt="Gists" width="264"></picture></a>
-  <a href="https://www.credly.com/users/nisamov/badges/credly"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/credly-oscuro.svg"><img src="media/enlaces/credly-claro.svg" alt="Credly" width="264"></picture></a>
+  <a href="https://orcid.org/0009-0008-5144-7706"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/orcid-oscuro.svg"><img src="media/enlaces/orcid-claro.svg" alt="ORCID" width="264"></picture></a>
+  <a href="https://www.linkedin.com/in/nisamov/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/linkedin-oscuro.svg"><img src="media/enlaces/linkedin-claro.svg" alt="LinkedIn" width="264"></picture></a>
   <a href="https://nisamov.is-a.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/sobremi-oscuro.svg"><img src="media/enlaces/sobremi-claro.svg" alt="Sobre mí" width="264"></picture></a>
+  <a href="https://www.credly.com/users/nisamov/badges/credly"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/credly-oscuro.svg"><img src="media/enlaces/credly-claro.svg" alt="Credly" width="264"></picture></a>
+  <a href="https://gist.github.com/nisamov"><picture><source media="(prefers-color-scheme: dark)" srcset="media/enlaces/gists-oscuro.svg"><img src="media/enlaces/gists-claro.svg" alt="Gists" width="264"></picture></a>
 </p>
